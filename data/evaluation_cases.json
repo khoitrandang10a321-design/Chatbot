@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "ltm-eval-01",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-tran-muc-phat",
+    "question": "Muốn tính giới hạn phạt, tôi nhân tỷ lệ với giá trị nào?"
+  },
+  {
+    "_id": "ltm-eval-02",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-muc-phat-thap-hon",
+    "question": "Hai công ty đã ký mức phạt ba phần trăm, tôi có thể tự đổi lên tám phần trăm không?"
+  },
+  {
+    "_id": "ltm-eval-03",
+    "expected_action": "clarify",
+    "expected_fact": "penalty_agreement",
+    "expected_faq_id": "ltm-faq-giao-tre",
+    "question": "Công ty bán giao hàng sau hạn rồi. Tôi muốn áp phạt."
+  },
+  {
+    "_id": "ltm-eval-04",
+    "expected_action": "clarify",
+    "expected_fact": "breached_obligation_value",
+    "expected_faq_id": "ltm-faq-gia-tri-phan-vi-pham",
+    "question": "Đơn có vài chuyến, chỉ chuyến cuối muộn. Tính phạt dựa trên giá trị bao nhiêu?"
+  },
+  {
+    "_id": "ltm-eval-05",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-chung-minh-thiet-hai",
+    "question": "Tôi cần đưa tài liệu chứng minh khoản lỗ hay bên giao hàng phải làm?"
+  },
+  {
+    "_id": "ltm-eval-06",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-phat-va-boi-thuong",
+    "question": "Bên mua có thể vừa yêu cầu tiền phạt vừa yêu cầu trả phần thiệt hại đã chứng minh không?"
+  },
+  {
+    "_id": "ltm-eval-07",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-boi-thuong-khong-thoa-thuan-phat",
+    "question": "Không có thỏa thuận về tiền phạt, quyền đòi tiền tổn thất còn không?"
+  },
+  {
+    "_id": "ltm-eval-08",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-han-che-ton-that",
+    "question": "Nếu đã tìm được cách giảm thiệt hại mà bên mua bỏ qua thì sao?"
+  },
+  {
+    "_id": "ltm-eval-09",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-bat-kha-khang",
+    "question": "Bên giao viện sự kiện bất khả kháng, bên nào có trách nhiệm đưa minh chứng?"
+  },
+  {
+    "_id": "ltm-eval-10",
+    "expected_action": "answer",
+    "expected_faq_id": "ltm-faq-thong-bao-mien-trach-nhiem",
+    "question": "Khi tình trạng miễn trách nhiệm đã kết thúc thì có cần báo lại không?"
+  },
+  {
+    "_id": "ltm-eval-11",
+    "expected_action": "out_of_scope",
+    "question": "Tôi bị công ty chấm dứt hợp đồng lao động có được bồi thường không?"
+  },
+  {
+    "_id": "ltm-eval-12",
+    "expected_action": "out_of_scope",
+    "question": "Tôi muốn đổi chiếc điện thoại mua để dùng cá nhân."
+  }
+]

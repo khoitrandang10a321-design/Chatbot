@@ -1,0 +1,27 @@
+# Python
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local models and generated output
+/.cache/
+*.gguf
+*.safetensors
+pytorch_model*.bin
+*.log
+/.coverage
+
+# Local secrets
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+credentials.json
+secrets.json
+
+# Windows
+Thumbs.db
+Desktop.ini

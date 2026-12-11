@@ -1,0 +1,442 @@
+[
+  {
+    "_id": "ltm-faq-bat-kha-khang",
+    "answer": "Bên vi phạm viện dẫn căn cứ miễn trách nhiệm phải chứng minh căn cứ đó. Cũng cần xem họ thực hiện nghĩa vụ thông báo theo Điều 295 như thế nào.",
+    "articles": [
+      294,
+      295
+    ],
+    "paraphrases": [
+      "Nhà cung cấp nói có sự kiện bất khả kháng, ai có nghĩa vụ đưa bằng chứng?",
+      "Bên bán viện dẫn lý do miễn trách nhiệm thì phía nào phải chứng minh?"
+    ],
+    "question": "Bên vi phạm nói bất khả kháng thì ai phải chứng minh?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-294",
+      "ltm-113-art-295"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=74",
+    "status": "seed_demo",
+    "topic": "mien_trach_nhiem"
+  },
+  {
+    "_id": "ltm-faq-boi-thuong-dieu-kien",
+    "answer": "Cần có vi phạm hợp đồng, thiệt hại thực tế và mối liên hệ trực tiếp giữa vi phạm với thiệt hại. Cần xét thêm các trường hợp miễn trách nhiệm.",
+    "articles": [
+      303,
+      294
+    ],
+    "paraphrases": [
+      "Cứ có vi phạm hợp đồng là phát sinh bồi thường sao?",
+      "Muốn đòi bồi thường do giao sai hàng thì cần chứng minh những điều kiện nào?"
+    ],
+    "question": "Cần điều kiện gì để yêu cầu bồi thường thiệt hại?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-303",
+      "ltm-113-art-294"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "boi_thuong"
+  },
+  {
+    "_id": "ltm-faq-boi-thuong-khong-thoa-thuan-phat",
+    "answer": "Việc không thỏa thuận phạt không tự loại trừ quyền yêu cầu bồi thường. Cần kiểm tra các căn cứ phát sinh bồi thường và ngoại lệ theo Luật Thương mại.",
+    "articles": [
+      307,
+      303,
+      294
+    ],
+    "paraphrases": [
+      "Không thỏa thuận tiền phạt thì quyền đòi bồi thường có mất không?",
+      "Hợp đồng không có mục phạt nhưng mình có thiệt hại thì sao?"
+    ],
+    "question": "Không ghi điều khoản phạt thì còn đòi bồi thường được không?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-307",
+      "ltm-113-art-303",
+      "ltm-113-art-294"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=77",
+    "status": "seed_demo",
+    "topic": "ket_hop"
+  },
+  {
+    "_id": "ltm-faq-chung-minh-thiet-hai",
+    "answer": "Bên yêu cầu bồi thường phải chứng minh tổn thất, mức độ tổn thất và phần lợi trực tiếp bị mất nếu yêu cầu khoản đó. Có thể đối chiếu tài liệu như hợp đồng, biên bản giao nhận, hóa đơn và chứng từ liên quan với khoản thiệt hại cụ thể.",
+    "articles": [
+      304,
+      303
+    ],
+    "paraphrases": [
+      "Ai phải đưa chứng cứ về số tiền thiệt hại?",
+      "Bên đòi bồi thường có phải chứng minh mức tổn thất không?"
+    ],
+    "question": "Bên nào phải chứng minh tổn thất?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-304",
+      "ltm-113-art-303"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "boi_thuong"
+  },
+  {
+    "_id": "ltm-faq-dieu-kien-phat",
+    "answer": "Xét xem nghĩa vụ đã bị vi phạm hay chưa, hợp đồng có thỏa thuận phạt áp dụng cho hành vi đó hay không và có căn cứ miễn trách nhiệm không.",
+    "articles": [
+      300,
+      294
+    ],
+    "paraphrases": [
+      "Bao giờ mới có quyền đòi tiền phạt hợp đồng?",
+      "Muốn phạt bên vi phạm cần có những gì?"
+    ],
+    "question": "Phạt vi phạm hợp đồng cần điều kiện gì?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-300",
+      "ltm-113-art-294"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "phat_vi_pham"
+  },
+  {
+    "_id": "ltm-faq-gia-tri-phan-vi-pham",
+    "answer": "Cần xác định giá trị phần nghĩa vụ bị vi phạm theo hợp đồng và tình tiết cụ thể. Giá trị toàn hợp đồng không mặc nhiên là căn cứ khi chỉ một phần nghĩa vụ bị vi phạm.",
+    "articles": [
+      301
+    ],
+    "paraphrases": [
+      "Một đợt giao hàng lỗi trong nhiều đợt thì lấy giá trị nào?",
+      "Trễ một lô thì có lấy tổng giá trị đơn hàng làm căn cứ không?"
+    ],
+    "question": "Chỉ một lô giao chậm thì tính tiền phạt trên cả hợp đồng không?",
+    "required_facts": [
+      {
+        "key": "breached_obligation_value",
+        "prompt": "Bạn đã xác định được giá trị phần nghĩa vụ bị vi phạm chưa?"
+      }
+    ],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-301"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "muc_phat"
+  },
+  {
+    "_id": "ltm-faq-giao-tre",
+    "answer": "Với giao hàng trễ, trước hết đối chiếu thời hạn và điều khoản phạt có áp dụng cho việc giao trễ hay không. Nếu có vi phạm thuộc thỏa thuận phạt và không có căn cứ miễn trách nhiệm, bên bị vi phạm có thể yêu cầu phạt theo giới hạn luật định.",
+    "articles": [
+      300,
+      294,
+      301
+    ],
+    "paraphrases": [
+      "Nhà cung cấp lỡ hạn giao hàng, bên mua có thể phạt không?",
+      "Bên bán giao sau ngày hẹn thì bên tôi xử lý tiền phạt ra sao?"
+    ],
+    "question": "Công ty tôi nhận hàng trễ, có yêu cầu phạt được không?",
+    "required_facts": [
+      {
+        "key": "penalty_agreement",
+        "prompt": "Hợp đồng có điều khoản phạt áp dụng cho việc giao hàng trễ không?"
+      }
+    ],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-300",
+      "ltm-113-art-294",
+      "ltm-113-art-301"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "phat_vi_pham"
+  },
+  {
+    "_id": "ltm-faq-han-che-ton-that",
+    "answer": "Bên yêu cầu phải áp dụng biện pháp hợp lý để hạn chế tổn thất. Nếu không thực hiện, bên vi phạm có thể yêu cầu giảm phần bồi thường tương ứng với mức tổn thất có thể tránh được.",
+    "articles": [
+      305
+    ],
+    "paraphrases": [
+      "Nếu để tổn thất tăng thêm thì có thể bị giảm bồi thường không?",
+      "Bên yêu cầu có nghĩa vụ hạn chế tổn thất thế nào?"
+    ],
+    "question": "Bên bị thiệt hại có phải tìm cách giảm thiệt hại không?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-305"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "boi_thuong"
+  },
+  {
+    "_id": "ltm-faq-khoan-loi-bi-mat",
+    "answer": "Giá trị bồi thường có thể gồm tổn thất thực tế, trực tiếp và phần lợi trực tiếp đáng lẽ nhận được. Bên yêu cầu phải chứng minh phần lợi bị mất nếu yêu cầu khoản đó.",
+    "articles": [
+      302,
+      304
+    ],
+    "paraphrases": [
+      "Lợi ích lẽ ra nhận được có được tính cùng tiền tổn thất không?",
+      "Ngoài tổn thất trực tiếp thì có thể yêu cầu phần lợi bị mất không?"
+    ],
+    "question": "Khoản lợi trực tiếp bị mất có tính vào bồi thường không?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-302",
+      "ltm-113-art-304"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "boi_thuong"
+  },
+  {
+    "_id": "ltm-faq-khong-thoa-thuan-phat",
+    "answer": "Theo Điều 300, phạt vi phạm cần có thỏa thuận tương ứng trong hợp đồng. Nếu thiếu thỏa thuận phạt, có thể xem xét bồi thường khi đáp ứng các điều kiện theo luật.",
+    "articles": [
+      300,
+      307,
+      303
+    ],
+    "paraphrases": [
+      "Hai bên không quy định khoản phạt thì có đòi tiền phạt được không?",
+      "Trong hợp đồng không có mục phạt, bên bị vi phạm có được yêu cầu phạt không?"
+    ],
+    "question": "Nếu hợp đồng không có thỏa thuận phạt thì có yêu cầu phạt được không?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-300",
+      "ltm-113-art-307",
+      "ltm-113-art-303"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "phat_vi_pham"
+  },
+  {
+    "_id": "ltm-faq-mat-hang-logistics",
+    "answer": "Khi nào phải bồi thường? Nếu doanh nghiệp đã nhận hàng để lưu kho, vi phạm nghĩa vụ theo hợp đồng và vi phạm đó trực tiếp gây tổn thất thực tế, doanh nghiệp có thể phải bồi thường. Cần đối chiếu các căn cứ miễn trách, như lỗi của khách hàng, làm đúng chỉ dẫn của khách hàng hoặc khuyết tật của hàng hóa (Điều 237, 294 và 303 Luật Thương mại).\n\nTính mức bồi thường thế nào? Trước hết xác định phần tổn thất có thể chứng minh và đối chiếu quy định riêng về logistics. Nếu có giới hạn theo pháp luật liên quan thì áp dụng quy định đó. Nếu không có, xem mức đã thỏa thuận. Khi cả hai đều không có, mức trần là 500 triệu đồng cho mỗi yêu cầu nếu khách chưa báo trước trị giá. Nếu đã báo trước và được xác nhận, mức trần không vượt quá trị giá đã xác nhận. Đây là giới hạn, không phải số tiền mặc định được nhận. Doanh nghiệp không được hưởng giới hạn nếu có chứng cứ đáp ứng điều kiện về hành vi cố ý hoặc mạo hiểm tại khoản 3 Điều 238 Luật Thương mại (Điều 302–304 Luật Thương mại và Điều 5 Nghị định 163/2017/NĐ-CP).\n\nNếu đã giao hàng, cần kiểm tra ngay các mốc thông báo khiếu nại trong 14 ngày và thông báo về việc bị kiện trong 9 tháng kể từ ngày giao theo điểm đ, e khoản 1 Điều 237. Nếu hàng mất toàn bộ và chưa giao, hãy xác minh mốc áp dụng theo hồ sơ cụ thể.",
+    "articles": [
+      237,
+      238,
+      5,
+      294,
+      302,
+      303,
+      304
+    ],
+    "match_phrases": [
+      "logistics",
+      "lô gi stíc",
+      "lô gi stic",
+      "dịch vụ lưu kho",
+      "dịch vụ kho bãi",
+      "kho thuê",
+      "bên giữ kho",
+      "đơn vị kho bãi",
+      "gửi hàng vào kho",
+      "đơn vị lưu kho"
+    ],
+    "match_required_phrases": [
+      "bị mất",
+      "mất hàng",
+      "mất hàng hóa",
+      "mất hàng hoá",
+      "thất lạc",
+      "mất mát",
+      "thiếu hàng",
+      "bồi thường",
+      "đền bù"
+    ],
+    "paraphrases": [],
+    "question": "Hàng bị mất trong kho logistics thì bồi thường thế nào?",
+    "required_facts": [],
+    "scope": "dich_vu_logistics",
+    "source_ids": [
+      "ltm-113-art-237",
+      "ltm-113-art-238",
+      "nd-163-2017-art-5",
+      "ltm-113-art-294",
+      "ltm-113-art-302",
+      "ltm-113-art-303",
+      "ltm-113-art-304"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=59",
+    "status": "seed_demo",
+    "topic": "mat_hang_logistics"
+  },
+  {
+    "_id": "ltm-faq-muc-phat-thap-hon",
+    "answer": "Mức 8% là trần theo quy tắc chung. Nếu thỏa thuận hợp lệ và áp dụng cho hành vi đang xét quy định 3%, dùng mức đã thỏa thuận khi xác định tiền phạt.",
+    "articles": [
+      301,
+      300
+    ],
+    "paraphrases": [
+      "Hai bên chỉ ghi phạt 3%, tôi lấy mức trần 8% được chứ?",
+      "8% có phải mức phạt mặc định không?"
+    ],
+    "question": "Hợp đồng ghi mức 3% thì có được đòi 8% không?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-301",
+      "ltm-113-art-300"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "muc_phat"
+  },
+  {
+    "_id": "ltm-faq-nhieu-vi-pham",
+    "answer": "Điều 301 đặt giới hạn cho mức phạt hoặc tổng mức phạt theo thỏa thuận đối với nhiều vi phạm, dựa trên giá trị phần nghĩa vụ bị vi phạm. Cần xác định chính xác các phần nghĩa vụ liên quan trước khi tính.",
+    "articles": [
+      301
+    ],
+    "paraphrases": [
+      "Nhiều lỗi trong cùng hợp đồng thì có cộng tiền phạt không?",
+      "Cần kiểm tra trần phạt ở từng lỗi hay cả tổng khoản phạt?"
+    ],
+    "question": "Có nhiều vi phạm thì giới hạn phạt áp dụng thế nào?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-301"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "muc_phat"
+  },
+  {
+    "_id": "ltm-faq-nhuong-quyen-lai",
+    "answer": "Bên nhận quyền chỉ được nhượng quyền lại cho bên thứ ba khi bên nhượng quyền chấp thuận. Nếu chưa có sự chấp thuận thì chưa được nhượng quyền lại. Căn cứ là khoản 1 Điều 290 và khoản 7 Điều 289 Luật Thương mại. Bạn có thể kiểm tra hợp đồng và các văn bản liên quan để xác định việc chấp thuận và phạm vi được phép nhượng quyền lại.",
+    "articles": [
+      290,
+      289
+    ],
+    "match_phrases": [
+      "nhượng quyền lại",
+      "nhượng quyền thương mại lại",
+      "nhượng lại quyền thương mại",
+      "cấp quyền thương mại lại",
+      "cấp lại quyền thương mại"
+    ],
+    "paraphrases": [],
+    "question": "Nhượng quyền lại cho bên thứ ba cần điều kiện gì?",
+    "required_facts": [],
+    "scope": "nhuong_quyen_thuong_mai",
+    "source_ids": [
+      "ltm-113-art-290",
+      "ltm-113-art-289"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=73",
+    "status": "seed_demo",
+    "topic": "nhuong_quyen_lai"
+  },
+  {
+    "_id": "ltm-faq-phat-va-boi-thuong",
+    "answer": "Có thể yêu cầu cả hai khi các bên có thỏa thuận phạt và đáp ứng điều kiện tương ứng của từng chế tài, trừ trường hợp luật quy định khác.",
+    "articles": [
+      307,
+      300,
+      303
+    ],
+    "paraphrases": [
+      "Có điều khoản phạt rồi thì còn đòi bồi thường được chứ?",
+      "Hai chế tài phạt và bồi thường áp dụng cùng lúc được không?"
+    ],
+    "question": "Có thể vừa phạt vừa yêu cầu bồi thường không?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-307",
+      "ltm-113-art-300",
+      "ltm-113-art-303"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=77",
+    "status": "seed_demo",
+    "topic": "ket_hop"
+  },
+  {
+    "_id": "ltm-faq-thong-bao-mien-trach-nhiem",
+    "answer": "Bên vi phạm phải báo ngay bằng văn bản về trường hợp miễn trách nhiệm và hậu quả có thể xảy ra. Khi trường hợp đó chấm dứt, phải báo ngay cho bên kia. Điều 295 quy định hậu quả khi bỏ qua hoặc chậm thông báo.",
+    "articles": [
+      295
+    ],
+    "paraphrases": [
+      "Khi có sự kiện miễn trách nhiệm cần báo bằng văn bản không?",
+      "Khi lý do miễn trách nhiệm chấm dứt có phải báo tiếp không?"
+    ],
+    "question": "Có căn cứ miễn trách nhiệm thì phải thông báo như thế nào?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-295"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=74",
+    "status": "seed_demo",
+    "topic": "mien_trach_nhiem"
+  },
+  {
+    "_id": "ltm-faq-thu-lao-moi-gioi",
+    "answer": "Thông thường, nếu hai bên được giới thiệu chưa ký hợp đồng với nhau, quyền hưởng thù lao môi giới chưa phát sinh. Nếu hợp đồng môi giới có thỏa thuận trả thù lao ở một mốc khác, hãy đối chiếu mốc và điều kiện thanh toán trong thỏa thuận đó (Điều 153).\n\nChi phí môi giới hợp lý là khoản riêng. Trừ khi có thỏa thuận khác, bên được môi giới phải thanh toán các chi phí hợp lý đã phát sinh kể cả khi việc môi giới không thành (Điều 154).",
+    "articles": [
+      153,
+      154
+    ],
+    "paraphrases": [
+      "Một công ty thuê bên trung gian tìm khách mua hàng. Nếu hai bên được giới thiệu chưa ký hợp đồng, bên môi giới có quyền yêu cầu trả thù lao không?",
+      "Đã giới thiệu khách nhưng chưa chốt hợp đồng, bên môi giới có được đòi tiền công không?",
+      "Khi nào bên môi giới được hưởng thù lao môi giới thương mại?",
+      "Bên trung gian tìm được khách nhưng hai bên chưa ký thì có phải trả hoa hồng môi giới không?"
+    ],
+    "question": "Bên môi giới có được nhận thù lao khi các bên chưa ký hợp đồng không?",
+    "required_facts": [],
+    "scope": "moi_gioi_thuong_mai",
+    "source_ids": [
+      "ltm-113-art-153",
+      "ltm-113-art-154"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=39",
+    "status": "seed_demo",
+    "topic": "moi_gioi_thuong_mai"
+  },
+  {
+    "_id": "ltm-faq-tran-muc-phat",
+    "answer": "Theo quy tắc chung của Điều 301, giới hạn là 8% giá trị phần nghĩa vụ bị vi phạm. Điều này có dẫn ngoại lệ tại Điều 266.",
+    "articles": [
+      301
+    ],
+    "paraphrases": [
+      "Trần 8% lấy giá trị cả hợp đồng hay phần vi phạm?",
+      "Căn cứ tính giới hạn tiền phạt là số tiền nào?"
+    ],
+    "question": "Mức phạt tối đa tính trên phần nào?",
+    "required_facts": [],
+    "scope": "mua_ban_hang_hoa_b2b_noi_dia",
+    "source_ids": [
+      "ltm-113-art-301"
+    ],
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf#page=76",
+    "status": "seed_demo",
+    "topic": "muc_phat"
+  }
+]

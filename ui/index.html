@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#122f34">
+  <meta name="description" content="Trợ lý tra cứu Luật Thương mại và Luật Thương mại điện tử Việt Nam.">
+  <title>Tra cứu luật thương mại</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#question">Chuyển đến ô nhập</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Thanh bên">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">§</div>
+        <div><strong>Tra cứu Luật</strong><span>Thương mại Việt Nam</span></div>
+      </div>
+      <button class="new-chat" type="button" id="new-chat"><span aria-hidden="true">＋</span> Cuộc trò chuyện mới</button>
+      <div class="history">
+        <h2>Cuộc trò chuyện</h2>
+        <p class="history-empty" id="history-empty">Các cuộc trò chuyện trên trình duyệt này sẽ hiển thị ở đây.</p>
+        <ul id="history-list" aria-label="Cuộc trò chuyện đã lưu"></ul>
+      </div>
+      <details class="knowledge">
+        <summary>Phạm vi tra cứu</summary>
+        <p>Luật Thương mại · Bản hợp nhất 113/VBHN-VPQH</p>
+        <ul>
+          <li>Môi giới, đại lý và xúc tiến thương mại</li>
+          <li>Bồi thường thiệt hại</li>
+          <li>Giao nhận, thanh toán và hủy hợp đồng</li><li>Thương mại điện tử và livestream bán hàng</li>
+        </ul>
+      </details>
+    </aside>
+    <button class="backdrop" id="backdrop" type="button" aria-label="Đóng thanh bên" tabindex="-1" hidden></button>
+
+    <main class="main" id="main">
+      <header class="topbar">
+        <div class="topbar-heading">
+          <button class="menu-button" type="button" id="menu-button" aria-controls="sidebar" aria-expanded="false" aria-label="Mở thanh bên">
+            <span></span><span></span><span></span>
+          </button>
+          <div><p>Trợ lý pháp luật</p><span>Luật Thương mại và Luật Thương mại điện tử</span></div>
+        </div>
+        <div class="service" id="service" title="Trạng thái kết nối">
+          <span class="service-dot" aria-hidden="true"></span><span id="service-label">Máy chủ local</span>
+        </div>
+      </header>
+
+      <div class="conversation" id="conversation">
+        <div class="chat-content">
+          <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+            <div class="welcome-card">
+              <div class="welcome-copy">
+                <h1 id="welcome-title">Bạn muốn tra cứu<br>quy định nào?</h1>
+                <p>Tra theo số điều hoặc hỏi về giao nhận, môi giới, đại lý, khuyến mại hay thương mại điện tử.</p>
+              </div>
+              <div class="welcome-mark" aria-hidden="true">§</div>
+            </div>
+            <h2 class="suggestion-heading">Câu hỏi gợi ý</h2>
+            <div class="suggestions" id="suggestions">
+              <button type="button" data-prompt="Mức phạt tối đa tính trên phần nào?">
+                <span class="suggestion-icon" aria-hidden="true">§</span>
+                <span><strong>Mức phạt vi phạm</strong><span>Mức phạt tối đa tính trên phần nào?</span></span>
+              </button>
+              <button type="button" data-prompt="Công ty tôi nhận hàng trễ, có yêu cầu phạt được không?">
+                <span class="suggestion-icon" aria-hidden="true">◷</span>
+                <span><strong>Giao hàng trễ</strong><span>Có thể yêu cầu phạt khi giao trễ?</span></span>
+              </button>
+              <button type="button" data-prompt="Có thể vừa phạt vừa yêu cầu bồi thường không?">
+                <span class="suggestion-icon" aria-hidden="true">≋</span>
+                <span><strong>Phạt và bồi thường</strong><span>Có thể yêu cầu cả hai cùng lúc?</span></span>
+              </button>
+            </div>
+          </section>
+          <div class="messages" id="messages" role="log" aria-label="Nội dung trò chuyện" aria-live="polite" aria-relevant="additions" hidden></div>
+        </div>
+      </div>
+
+      <div class="composer-area">
+        <form class="composer" id="composer">
+          <label class="sr-only" for="question">Câu hỏi về luật thương mại</label>
+          <textarea id="question" name="question" rows="1" maxlength="500" placeholder="Nhập câu hỏi về luật thương mại…" aria-describedby="composer-help"></textarea>
+          <button type="submit" id="send-button" disabled>Gửi <span aria-hidden="true">↵</span></button>
+        </form>
+        <div class="composer-meta" id="composer-help">
+          <span>Enter để gửi · Shift + Enter để xuống dòng</span>
+          <span id="character-count" aria-hidden="true">0/500</span>
+        </div>
+        <p class="footnote">Thông tin dùng để tra cứu. Hãy đối chiếu văn bản gốc trước khi áp dụng.</p>
+        <p class="sr-only" id="announcement" role="status" aria-live="polite"></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
+
+

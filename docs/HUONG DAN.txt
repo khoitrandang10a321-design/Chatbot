@@ -1,0 +1,67 @@
+CHATBOT LUẬT THƯƠNG MẠI
+
+1. Mở
+Nhấp đúp "Chay Chatbot.cmd". Nếu máy chủ đang chạy, file sẽ mở giao diện hiện có.
+Giao diện: http://127.0.0.1:8000/
+Trang thử API: http://127.0.0.1:8000/docs
+MongoDB Server phải chạy tại 127.0.0.1:27017. Compass là tùy chọn.
+
+2. Thử
+- Muốn tính giới hạn phạt, tôi nhân tỷ lệ với giá trị nào?
+- Công ty bán giao hàng sau hạn rồi. Tôi muốn áp phạt.
+- Trả lời tiếp: Không có điều khoản phạt.
+- Tôi bị sa thải thì sao?
+
+3. Luồng chạy trên máy
+FastAPI → PhoBERT tìm trong faq → MongoDB lấy điều luật → LangChain + Qwen chọn đoạn
+luật → hiển thị phần giải thích đã đối chiếu, trích nguyên văn và liên kết nguồn.
+Nếu mô hình không sẵn sàng, giao diện ghi rõ đang dùng câu trả lời tham khảo.
+Chỉ sử dụng nội dung luật trong phạm vi của đề tài. Không cần API key hay trả phí theo lượt.
+Lịch sử chat lưu trong trình duyệt đang dùng. Máy chủ mặc định chỉ nghe ở 127.0.0.1.
+
+4. Dữ liệu
+- legal_chatbot.faq chứa câu hỏi, cách hỏi tương đương, đáp án và các ID nguồn.
+- legal_chatbot.legal_sources chứa các điều luật, thông tin hiệu lực và URL chính thức.
+- legal_chatbot.evaluation_cases dùng để thử độ chính xác.
+- Nguồn giữ mốc kiểm tra 2026-12-08. Điều 266 có phạm vi riêng, dùng tham khảo ngoại lệ.
+- Hạn chế phiên bản: chưa tra cứu các quy định áp dụng từ 2028 và các trường hợp chuyển tiếp.
+- Cập nhật nội dung nguồn theo văn bản chính thức và ngày có hiệu lực trước khi sửa đáp án.
+- Nếu thêm FAQ hoặc sửa câu hỏi, chạy .\.venv\Scripts\python.exe -m scripts.index_phobert trong thư mục dự án.
+
+5. Kiểm tra Python và thư viện trong môi trường dự án
+Mở Command Prompt (CMD). Nếu dùng terminal trong VS Code, chọn profile Command Prompt.
+Chạy lần lượt từng dòng sau.
+
+cd /d "D:\Chatbot Luat Thuong Mai"
+.venv\Scripts\python.exe --version
+.venv\Scripts\python.exe -m pip show fastapi uvicorn
+
+Nếu đầu dòng terminal có chữ PS, bạn đang dùng PowerShell. Dùng các lệnh sau.
+
+Set-Location -LiteralPath 'D:\Chatbot Luat Thuong Mai'
+& '.\.venv\Scripts\python.exe' --version
+& '.\.venv\Scripts\python.exe' -m pip show fastapi uvicorn
+
+Chạy mỗi lệnh trên một dòng. Bỏ dấu \ ở cuối dòng nếu có khi sao chép.
+
+Kiểm tra dòng Location của cả hai gói trỏ đến thư mục .venv\Lib\site-packages trong dự án.
+
+6. Code nằm ở đâu?
+- ui/ — Giao diện HTML, CSS và JavaScript.
+- backend/main.py — FastAPI, POST /chat, kiểm tra đầu vào và điều phối câu hỏi.
+- backend/search/ — Tra điều luật, vector PhoBERT, tìm đoạn luật và bảo lưu quyền sở hữu.
+- backend/services/ — RAG với Qwen local, câu hỏi bổ sung và các bước tiếp theo.
+- scripts/ — Chạy hệ thống, nhập các bộ luật, tạo vector FAQ và thử Jev riêng.
+- data/ — File JSON nguồn để nhập vào MongoDB.
+- main.py và run_local.py ở thư mục gốc là điểm chạy tương thích.
+
+Chạy các công cụ từ thư mục gốc bằng Python trong .venv, theo mẫu:
+.venv\Scripts\python.exe -m scripts.index_phobert
+.venv\Scripts\python.exe -m scripts.import_full_trade_law
+.venv\Scripts\python.exe -m scripts.import_ecommerce_law
+.venv\Scripts\python.exe -m scripts.import_ownership_retention
+
+Tài liệu tham chiếu
+https://www.datacamp.com/tutorial/building-a-rag-system-with-langchain-and-fastapi
+https://vanban.chinhphu.vn/?docid=215232&pageid=27160
+https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF
