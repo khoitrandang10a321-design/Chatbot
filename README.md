@@ -1,34 +1,75 @@
-# Chatbot Luật Thương mại Việt Nam
+# Chatbot tra cứu Luật Thương mại Việt Nam
 
-Chatbot chạy trên máy cá nhân. Giao diện gửi câu hỏi tới FastAPI. Backend tra văn bản trong MongoDB theo số điều, từ khóa hoặc vector PhoBERT. Nếu có FAQ phù hợp, Qwen local có thể chọn đoạn luật để đối chiếu. Bot có thể hỏi thêm dữ kiện và gợi ý các bước kiểm tra hồ sơ.
+Ứng dụng web để **đặt câu hỏi bằng tiếng Việt và tra cứu điều luật có dẫn nguồn**. Bạn có thể hỏi theo số điều hoặc mô tả một tình huống, chẳng hạn giao hàng trễ, mất hàng trong kho logistics hay nhượng quyền lại. Với các tình huống được hỗ trợ, bot còn hỏi thêm dữ kiện và gợi ý giấy tờ hoặc điều khoản cần kiểm tra.
 
-## Cấu trúc dự án
+Dự án kết hợp **FastAPI**, **MongoDB**, **PhoBERT** và **Qwen local**. Ứng dụng chạy trên máy cá nhân, với giao diện chat và trang Swagger để thử API.
 
-```text
-.
-├── backend/
-│   ├── main.py        # API /chat, /api/health và điều phối câu hỏi
-│   ├── search/        # Tra điều luật, FAQ, vector PhoBERT
-│   └── services/      # RAG với Qwen, hỏi thêm và gợi ý các bước
-├── ui/                # HTML, CSS và JavaScript
-├── data/              # Luật, FAQ và ca kiểm thử để nhập MongoDB
-├── scripts/           # Chạy local, nhập dữ liệu, lập chỉ mục
-├── docs/              # Hướng dẫn vận hành chi tiết
-├── requirements.txt   # Phiên bản các thư viện đã dùng
-└── Chay Chatbot.cmd   # Mở chatbot trên Windows
+[Thử nhanh](#thử-nhanh) · [Hệ thống hoạt động thế nào](#hệ-thống-hoạt-động-thế-nào) · [Cài trên máy khác](#cài-trên-máy-windows-khác) · [Cấu trúc mã nguồn](#cấu-trúc-mã-nguồn)
+
+## Thử nhanh
+
+Trên máy đã thiết lập, mở [Chay Chatbot.cmd](Chay%20Chatbot.cmd) rồi truy cập [giao diện chat](http://127.0.0.1:8000/). Nếu mới tải dự án, làm theo mục [cài đặt](#cài-trên-máy-windows-khác) trước.
+
+| Câu hỏi gợi ý | Bạn có thể xem gì? |
+| --- | --- |
+| “Tra cứu Điều 290 Luật Thương mại.” | Toàn văn điều luật và liên kết mở nguồn. |
+| “Bên nhận quyền có được nhượng quyền lại nếu bên nhượng quyền chưa đồng ý không?” | Câu trả lời có căn cứ và câu hỏi tiếp về sự chấp thuận trong hợp đồng hoặc văn bản riêng. |
+| “Hàng hóa bị mất trong kho logistics thì khi nào doanh nghiệp phải bồi thường?” | Điều kiện cần đối chiếu, hướng dẫn giữ chứng từ và câu hỏi bổ sung về hợp đồng, trị giá hàng. |
+| “Công ty giao hàng sau Tết dù hợp đồng yêu cầu giao trước Tết. Tôi có thể từ chối nhận và yêu cầu bồi thường không?” | Câu trả lời chia theo từng vấn đề như thời hạn giao, từ chối nhận hàng và bồi thường. |
+
+Bạn có thể trả lời câu hỏi bổ sung ngay trong cùng cuộc trò chuyện. Chẳng hạn, sau khi bot hỏi về hợp đồng nhượng quyền, nhập “Bên nhượng quyền chưa đồng ý” để bot đối chiếu thêm dữ kiện.
+
+## Hệ thống hoạt động thế nào
+
+```mermaid
+flowchart LR
+    UI["Giao diện chat"] --> API["FastAPI · POST /chat"]
+    API --> Search["Tìm theo số điều, từ khóa hoặc vector"]
+    Search <--> Mongo[("MongoDB · Văn bản, FAQ và vector")]
+    Search -. "Mã hóa câu hỏi khi cần" .-> PhoBERT["PhoBERT"]
+    Search --> Reply["Câu trả lời và nguồn để đối chiếu"]
+    Search -. "Nhánh FAQ có căn cứ" .-> Qwen["Qwen local · Chọn đoạn luật"]
+    Qwen --> Reply
+    Reply --> UI
 ```
 
-## Chạy trên máy đã cài
+| Thành phần | Vai trò trong dự án |
+| --- | --- |
+| **FastAPI** | Nhận câu hỏi và lịch sử, điều phối tìm kiếm, trả về câu trả lời cùng nguồn và gợi ý tiếp theo. |
+| **MongoDB** | Lưu nội dung điều luật, FAQ, vector đã tạo và dữ liệu kiểm thử. |
+| **PhoBERT** | Mã hóa câu hỏi tiếng Việt thành vector. Backend dùng vector cùng từ khóa để xếp hạng nội dung liên quan. |
+| **LangChain và Qwen** | Chuẩn bị ngữ cảnh cho mô hình local. Ở nhánh FAQ, Qwen có thể chọn đoạn luật để người dùng kiểm tra phần trả lời đã soạn. |
+| **HTML, CSS và JavaScript** | Hiển thị phản hồi, liên kết căn cứ và bước tiếp theo. Lịch sử cuộc trò chuyện được lưu trong trình duyệt. |
 
-Nhấp đúp `Chay Chatbot.cmd`, hoặc chạy `.venv\Scripts\python.exe -m scripts.run_local` từ thư mục dự án. Mở [giao diện chatbot](http://127.0.0.1:8000/), [Swagger](http://127.0.0.1:8000/docs) hoặc [trạng thái dịch vụ](http://127.0.0.1:8000/api/health).
+## Dữ liệu và phạm vi
 
-## Thiết lập trên một máy Windows khác
+| Bộ dữ liệu | Nội dung |
+| --- | --- |
+| Luật Thương mại | 324 số điều theo Văn bản hợp nhất 113/VBHN-VPQH, có ghi nhận những điều đã bị bãi bỏ. |
+| Luật Thương mại điện tử | 41 điều của Luật 122/2025/QH15. |
+| Căn cứ bổ sung | Một số quy định về bảo lưu quyền sở hữu và giới hạn trách nhiệm logistics. |
+| Hỏi đáp và kiểm thử | 18 FAQ mẫu và 12 tình huống đánh giá để kiểm tra cách bot nhận diện câu hỏi. |
 
-Dự án đã được chạy với Python 3.14.7. Khởi động MongoDB Server ở `127.0.0.1:27017`, rồi mở Command Prompt (CMD) trong thư mục dự án. Các lệnh sau tạo môi trường riêng, nạp dữ liệu và lập chỉ mục.
+Mỗi căn cứ có liên kết nguồn để đối chiếu. Khi dữ kiện chưa đủ hoặc câu hỏi nằm ngoài kho, bot có thể hỏi thêm hoặc báo chưa tìm thấy căn cứ. Khi áp dụng vào việc thực tế, hãy đối chiếu văn bản gốc, ngày hiệu lực và hồ sơ của mình.
+
+Nguồn chính: [Văn bản hợp nhất Luật Thương mại](https://vanban.chinhphu.vn/?docid=215232&pageid=27160) · [Luật Thương mại điện tử](https://congbao.chinhphu.vn/van-ban/luat-so-122-2025-qh15-468683.htm).
+
+## Cài trên máy Windows khác
+
+### 1. Chuẩn bị môi trường
+
+Tải hoặc clone repo, cài **Python 3.14** và khởi động **MongoDB Server** tại `127.0.0.1:27017`. Dự án đã chạy trên Python 3.14.7. Mở **Command Prompt (CMD)** tại thư mục dự án, nơi có `requirements.txt`.
 
 ```bat
 py -3.14 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+### 2. Nạp dữ liệu và lập chỉ mục
+
+Chạy từng dòng theo thứ tự. Lần tải [PhoBERT](https://huggingface.co/vinai/phobert-base) đầu tiên cần kết nối mạng.
+
+```bat
 .venv\Scripts\python.exe -m scripts.import_seed
 .venv\Scripts\python.exe -m scripts.index_phobert --download
 .venv\Scripts\python.exe -m scripts.import_full_trade_law
@@ -37,19 +78,41 @@ py -3.14 -m venv .venv
 .venv\Scripts\python.exe -m scripts.import_logistics_faq
 ```
 
-Lần lập chỉ mục đầu cần mạng để tải [PhoBERT](https://huggingface.co/vinai/phobert-base). Chạy theo thứ tự để mô hình sẵn sàng trước khi tạo vector điều luật. Các script nhập chỉ bổ sung bản ghi thiếu hoặc đối chiếu với dữ liệu nguồn tương ứng.
+### 3. Mở chatbot
 
-### Bật Qwen local
+Nhấp đúp `Chay Chatbot.cmd` hoặc chạy:
 
-Tải gói Windows CPU từ [llama.cpp Releases](https://github.com/ggml-org/llama.cpp/releases). Giải nén chương trình và các DLL đi kèm sao cho `llama-server.exe` nằm ở `.cache\llama\bin\llama-server.exe`. Tải một bản GGUF tương thích từ [Qwen2.5-1.5B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) và lưu ở `.cache\llama\model.gguf`. Sau đó mở `Chay Chatbot.cmd`. Khi mô hình lên, `/api/health` báo `generator_ready: true`.
+```bat
+.venv\Scripts\python.exe -m scripts.run_local
+```
 
-Bạn có thể chạy tính năng tra cứu trước khi thiết lập Qwen. Script `scripts/test_jev_openrouter.py` dùng để thử Jev riêng, cần khóa OpenRouter nếu chạy.
+| Địa chỉ local | Dùng để |
+| --- | --- |
+| [127.0.0.1:8000](http://127.0.0.1:8000/) | Mở giao diện chat |
+| [127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) | Thử `POST /chat` trên Swagger |
+| [127.0.0.1:8000/api/health](http://127.0.0.1:8000/api/health) | Kiểm tra kết nối kho dữ liệu và trạng thái Qwen |
 
-## Dữ liệu và kiểm thử
+<details>
+<summary>Bật Qwen local để chọn trích đoạn luật</summary>
 
-- Luật Thương mại gồm 324 số điều theo bản hợp nhất 113/VBHN-VPQH. Dữ liệu ghi rõ những điều đã bãi bỏ.
-- Luật Thương mại điện tử gồm 41 điều của Luật 122/2025/QH15. Kho cũng có căn cứ bổ sung về bảo lưu quyền sở hữu và logistics.
-- `data/faq.json` và `data/evaluation_cases.json` là dữ liệu mẫu để dựng lại kho. Lịch sử hội thoại do trình duyệt lưu.
-- Thử nhập “Tra cứu Điều 290 Luật Thương mại” để kiểm tra tra theo số điều, rồi thử “Hàng hóa bị mất trong kho của doanh nghiệp logistics, mức bồi thường tính thế nào?” để kiểm tra câu tình huống và hỏi thêm.
+1. Tải bản Windows CPU từ [llama.cpp Releases](https://github.com/ggml-org/llama.cpp/releases). Giải nén chương trình và các DLL đi kèm sao cho có file `.cache\llama\bin\llama-server.exe`.
+2. Lưu tệp mô hình GGUF từ [Qwen2.5-1.5B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) tại `.cache\llama\model.gguf`.
+3. Mở lại launcher và kiểm tra `generator_ready: true` tại `/api/health`. Bạn có thể dùng chức năng tra cứu khi chưa cài Qwen.
 
-Xem thêm [hướng dẫn vận hành](docs/HUONG%20DAN.txt), [văn bản hợp nhất Luật Thương mại](https://vanban.chinhphu.vn/?docid=215232&pageid=27160) và [Luật Thương mại điện tử](https://congbao.chinhphu.vn/van-ban/luat-so-122-2025-qh15-468683.htm).
+</details>
+
+## Cấu trúc mã nguồn
+
+| Vị trí | Mở khi muốn tìm hiểu hoặc sửa |
+| --- | --- |
+| [`ui/`](ui/) | Bố cục, cách gửi câu hỏi, hiển thị nguồn và lưu lịch sử. |
+| [`backend/main.py`](backend/main.py) | Các route FastAPI, kiểm tra đầu vào và thứ tự xử lý câu hỏi. |
+| [`backend/search/`](backend/search/) | Tra số điều, tìm theo nội dung và vector PhoBERT. |
+| [`backend/services/`](backend/services/) | Gọi Qwen, hỏi thêm và viết hướng dẫn theo chủ đề. |
+| [`data/`](data/) | JSON chứa văn bản, FAQ và tình huống đánh giá. |
+| [`scripts/`](scripts/) | Lệnh chạy local, nhập MongoDB và tạo vector. |
+| [`docs/`](docs/) | Hướng dẫn vận hành bằng CMD hoặc PowerShell. |
+
+Để thử API riêng, gửi JSON `{"question":"Tra cứu Điều 290 Luật Thương mại","history":[]}` đến `POST /chat`. Kết quả có thể chứa `answer`, `sources`, `follow_up` và `next_steps` tùy loại câu hỏi.
+
+Xem [hướng dẫn vận hành chi tiết](docs/HUONG%20DAN.txt) khi cần kiểm tra môi trường Python hoặc cập nhật dữ liệu.
