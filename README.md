@@ -6,6 +6,34 @@ Dự án kết hợp **FastAPI**, **MongoDB**, **PhoBERT** và **Qwen local**. �
 
 [Thử nhanh](#thử-nhanh) · [Hệ thống hoạt động thế nào](#hệ-thống-hoạt-động-thế-nào) · [Cài trên máy khác](#cài-trên-máy-windows-khác) · [Cấu trúc mã nguồn](#cấu-trúc-mã-nguồn)
 
+## Cấu trúc dự án
+
+```text
+Chatbot/
+├── backend/
+│   └── app/
+│       ├── main.py       # FastAPI và các endpoint
+│       ├── paths.py      # Đường dẫn dữ liệu, giao diện và mô hình
+│       ├── search/       # Tra điều luật, FAQ và vector PhoBERT
+│       └── services/     # Qwen local và xử lý hội thoại
+├── frontend/            # Giao diện HTML, CSS và JavaScript
+├── data/                # Văn bản pháp luật, FAQ, ca kiểm thử
+├── docs/                # Bản đồ mã nguồn và hướng dẫn sử dụng
+├── scripts/             # Khởi động, nhập dữ liệu, tạo vector
+├── requirements.txt     # Thư viện Python
+├── Chay Chatbot.cmd     # Launcher Windows
+└── README.md
+```
+
+Xem [bản đồ mã nguồn](docs/CODE_MAP.md) để biết file nào cần mở khi muốn sửa giao diện, tìm kiếm hoặc câu hỏi bổ sung.
+
+## Tính năng chính
+
+- Tra cứu theo số điều hoặc hỏi bằng tình huống tiếng Việt.
+- Hiển thị câu trả lời, trích đoạn và liên kết văn bản để đối chiếu.
+- Gợi ý chứng từ cần kiểm tra và tiếp nhận dữ kiện bổ sung trong cùng cuộc trò chuyện.
+- Chạy trên Windows với FastAPI, MongoDB và mô hình local.
+
 ## Thử nhanh
 
 Trên máy đã thiết lập, mở [Chay Chatbot.cmd](Chay%20Chatbot.cmd) rồi truy cập [giao diện chat](http://127.0.0.1:8000/). Nếu mới tải dự án, làm theo mục [cài đặt](#cài-trên-máy-windows-khác) trước.
@@ -105,10 +133,10 @@ Nhấp đúp `Chay Chatbot.cmd` hoặc chạy:
 
 | Vị trí | Mở khi muốn tìm hiểu hoặc sửa |
 | --- | --- |
-| [`ui/`](ui/) | Bố cục, cách gửi câu hỏi, hiển thị nguồn và lưu lịch sử. |
-| [`backend/main.py`](backend/main.py) | Các route FastAPI, kiểm tra đầu vào và thứ tự xử lý câu hỏi. |
-| [`backend/search/`](backend/search/) | Tra số điều, tìm theo nội dung và vector PhoBERT. |
-| [`backend/services/`](backend/services/) | Gọi Qwen, hỏi thêm và viết hướng dẫn theo chủ đề. |
+| [`frontend/`](frontend/) | Bố cục, cách gửi câu hỏi, hiển thị nguồn và lưu lịch sử. |
+| [`backend/app/main.py`](backend/app/main.py) | Các route FastAPI, kiểm tra đầu vào và thứ tự xử lý câu hỏi. |
+| [`backend/app/search/`](backend/app/search/) | Tra số điều, tìm theo nội dung và vector PhoBERT. |
+| [`backend/app/services/`](backend/app/services/) | Gọi Qwen, hỏi thêm và viết hướng dẫn theo chủ đề. |
 | [`data/`](data/) | JSON chứa văn bản, FAQ và tình huống đánh giá. |
 | [`scripts/`](scripts/) | Lệnh chạy local, nhập MongoDB và tạo vector. |
 | [`docs/`](docs/) | Hướng dẫn vận hành bằng CMD hoặc PowerShell. |

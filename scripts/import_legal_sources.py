@@ -2,7 +2,7 @@
 
 import json
 
-from backend.paths import DATA_DIR
+from backend.app.paths import DATA_DIR
 from pymongo import MongoClient
 
 source_path = DATA_DIR / "legal_corpus.json"

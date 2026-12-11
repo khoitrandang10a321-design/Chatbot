@@ -47,10 +47,10 @@ Chạy mỗi lệnh trên một dòng. Bỏ dấu \ ở cuối dòng nếu có k
 Kiểm tra dòng Location của cả hai gói trỏ đến thư mục .venv\Lib\site-packages trong dự án.
 
 6. Code nằm ở đâu?
-- ui/ — Giao diện HTML, CSS và JavaScript.
-- backend/main.py — FastAPI, POST /chat, kiểm tra đầu vào và điều phối câu hỏi.
-- backend/search/ — Tra điều luật, vector PhoBERT, tìm đoạn luật và bảo lưu quyền sở hữu.
-- backend/services/ — RAG với Qwen local, câu hỏi bổ sung và các bước tiếp theo.
+- frontend/ — Giao diện HTML, CSS và JavaScript.
+- backend/app/main.py — FastAPI, POST /chat, kiểm tra đầu vào và điều phối câu hỏi.
+- backend/app/search/ — Tra điều luật, vector PhoBERT, tìm đoạn luật và bảo lưu quyền sở hữu.
+- backend/app/services/ — RAG với Qwen local, câu hỏi bổ sung và các bước tiếp theo.
 - scripts/ — Chạy hệ thống, nhập các bộ luật, tạo vector FAQ và thử Jev riêng.
 - data/ — File JSON nguồn để nhập vào MongoDB.
 - main.py và run_local.py ở thư mục gốc là điểm chạy tương thích.

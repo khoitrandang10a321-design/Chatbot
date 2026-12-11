@@ -3,7 +3,7 @@ import json
 
 from pymongo import MongoClient, UpdateOne
 
-from backend.paths import DATA_DIR
+from backend.app.paths import DATA_DIR
 
 
 def main():

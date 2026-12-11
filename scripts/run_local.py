@@ -9,7 +9,7 @@ import time
 import webbrowser
 from urllib.request import ProxyHandler, build_opener
 
-from backend.paths import CACHE_DIR, ROOT
+from backend.app.paths import CACHE_DIR, ROOT
 
 API = "http://127.0.0.1:8000"
 MODEL_API = "http://127.0.0.1:8089"
@@ -89,7 +89,7 @@ def main():
     try:
         env = {**os.environ, "LANGSMITH_TRACING": "false", "LANGCHAIN_TRACING_V2": "false"}
         server = subprocess.Popen(
-            [sys.executable, "-m", "uvicorn", "main:app", "--host", "127.0.0.1", "--port", "8000"],
+            [sys.executable, "-m", "uvicorn", "backend.app.main:app", "--host", "127.0.0.1", "--port", "8000"],
             cwd=ROOT,
             env=env,
         )

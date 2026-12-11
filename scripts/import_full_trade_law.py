@@ -1,10 +1,10 @@
 """Import all 324 numbered entries of the consolidated Trade Law."""
 import json
 
-from backend.paths import DATA_DIR
+from backend.app.paths import DATA_DIR
 from pymongo import MongoClient, UpdateOne
 
-from backend.search.law_search import LAW, build_index
+from backend.app.search.law_search import LAW, build_index
 
 
 def main():

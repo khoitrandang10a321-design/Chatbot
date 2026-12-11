@@ -3,8 +3,8 @@ import json
 
 from pymongo import MongoClient
 
-from backend.paths import DATA_DIR
-from backend.search.ownership_retention import ARTICLES, CIVIL_LAW
+from backend.app.paths import DATA_DIR
+from backend.app.search.ownership_retention import ARTICLES, CIVIL_LAW
 
 
 def import_sources():

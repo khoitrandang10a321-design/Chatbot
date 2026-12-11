@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field
 from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 
-from .paths import UI_DIR
+from .paths import FRONTEND_DIR
 from .services.guided_chat import add_guidance, apply_fact, continuation
 from .search.law_search import GET_ARTICLE, OTHER_LAW, direct_law, lookup_by_scope, question_parts, structured_delivery
 from .search.ownership_retention import lookup_ownership_retention
@@ -17,7 +17,7 @@ from .search.phobert_search import confident_match, search_faqs, variants
 from .services.rag_service import generate_answer, generator_ready, legal_documents
 
 app = FastAPI(title="Chatbot luật thương mại", version="0.4.0")
-app.mount("/assets", StaticFiles(directory=UI_DIR), name="assets")
+app.mount("/assets", StaticFiles(directory=FRONTEND_DIR), name="assets")
 client = MongoClient("mongodb://127.0.0.1:27017", serverSelectionTimeoutMS=3000)
 db = client["legal_chatbot"]
 logger = logging.getLogger(__name__)
@@ -118,7 +118,7 @@ def follow_up(request, question, faqs):
 
 @app.get("/", include_in_schema=False)
 def homepage():
-    return FileResponse(UI_DIR / "index.html", headers={"Cache-Control": "no-cache"})
+    return FileResponse(FRONTEND_DIR / "index.html", headers={"Cache-Control": "no-cache"})
 
 
 @app.get("/api/health")

@@ -1,10 +1,10 @@
 """Import all reviewed articles of Law 122/2025/QH15 and add local search vectors."""
 import json
 
-from backend.paths import DATA_DIR
+from backend.app.paths import DATA_DIR
 from pymongo import MongoClient, UpdateOne
 
-from backend.search.law_search import ECOM_LAW, build_index
+from backend.app.search.law_search import ECOM_LAW, build_index
 
 path = DATA_DIR / "luat_thuong_mai_dien_tu_122.json"
 records = json.loads(path.read_text(encoding="utf-8"))

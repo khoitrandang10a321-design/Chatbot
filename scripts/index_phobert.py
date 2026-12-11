@@ -4,7 +4,7 @@ import argparse
 
 from pymongo import MongoClient
 
-from backend.search.phobert_search import ENCODER_VERSION, VECTOR_FIELD, download_model, encode, fingerprint, variants
+from backend.app.search.phobert_search import ENCODER_VERSION, VECTOR_FIELD, download_model, encode, fingerprint, variants
 
 
 def main():

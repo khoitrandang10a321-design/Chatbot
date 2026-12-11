@@ -1,10 +1,10 @@
 """Import and index the reviewed sales-of-goods article corpus."""
 import json
 
-from backend.paths import DATA_DIR
+from backend.app.paths import DATA_DIR
 from pymongo import MongoClient, UpdateOne
 
-from backend.search.law_search import build_index
+from backend.app.search.law_search import build_index
 
 corpus = json.loads((DATA_DIR / "mua_ban_hang_hoa.json").read_text(encoding="utf-8"))
 assert {row["article"] for row in corpus} == {3, 24, 266, *range(34, 63), *range(292, 320)}
